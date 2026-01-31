@@ -335,4 +335,51 @@ test('Pos_Fun_0028',async ({ page }) => {
   
 });
 
+test('Pos_Fun_0029',async ({ page }) => {
+  await page.goto('https://www.swifttranslator.com/');
+
+  const inputBox = page.locator('textarea');
+  const outputBox = page.locator('div.whitespace-pre-wrap.overflow-y-auto.flex-grow.bg-slate-50');
+
+  await inputBox.fill('oyaa birthday party ekata yanavadha ?eeka thiyenne weekend ekelu .eeth mata nam yanna wena ekak na .ape family eke aya edhata family trip ekak yanna katha karagena .oyaa yanawanam eyaata kiyanna puluwandha mee gana .mage laga eyage contact na');
+
+  await expect(outputBox).toContainText('ඔයා birthday party එකට යනවද ?ඒක තියෙන්නෙ weekend එකෙලු .ඒත් මට නම් යන්න වෙන එකක් නෑ .ape family eke අය එදාට family trip එකක් යන්න කතකරගෙන .ඔයා යනවනම් එයාට කියන්න පුලුවන්ද මේගැන .mage ලග එයගෙ contact නෑ');
+  
+});
+
+test('Pos_Fun_0030',async ({ page }) => {
+  await page.goto('https://www.swifttranslator.com/');
+
+  const inputBox = page.locator('textarea');
+  const outputBox = page.locator('div.whitespace-pre-wrap.overflow-y-auto.flex-grow.bg-slate-50');
+
+  await inputBox.fill('programme eka dhaen start karanna hadhanne .oyata puluvandha snacks tika around 9.30 vage venakota genath dhenna ?dhaen mata methanin eliyata enna vidiyak na .iilagata mage speech eka karanna thiyenne.anika methana evanna puluvan kauruth naeha .please oyata puluvan nam loku udhauvak naethnam loku prashnayak venne');
+
+  await expect(outputBox).toContainText('programme එක දැන් start කරන්න හදන්නෙ .ඔයට පුලුවන්ද snacks ටික around 9.30 වගෙ වෙනකොට ගෙනත් දෙන්න ?ඩැන් මට මෙතනින් එලියට එන්න විඩියක් ඊලගට mage speech එක කරන්න තියෙන්නෙ.අනික මෙතන එවන්න පුලුවන් කෞරුත් නැහ .please ඔයට පුලුවන් නම් ලොකු උදව්වක් නැත්නම් ලොකු ප්‍රශ්නයක් වෙන්නෙ');
+  
+});
+
+test('Pos_Fun_0031',async ({ page }) => {
+  await page.goto('https://www.swifttranslator.com/');
+
+  const inputBox = page.locator('textarea');
+  const outputBox = page.locator('div.whitespace-pre-wrap.overflow-y-auto.flex-grow.bg-slate-50');
+
+  await inputBox.fill('ee project eka karanna thiyenne group project ekak vidhiyata .eka group eheka membersla 4k inna onelu ');
+
+  await expect(outputBox).toContainText('ඒ project එක කරන්න තියෙන්නෙ group project එකක් විඩියට .එක group එහෙක මෙම්බෙර්ස්ල 4ක් ඉන්න ඔනෙලු ');
+  
+});
+
+test('Pos_Fun_0032',async ({ page }) => {
+  await page.goto('https://www.swifttranslator.com/');
+
+  const inputBox = page.locator('textarea');
+  const outputBox = page.locator('div.whitespace-pre-wrap.overflow-y-auto.flex-grow.bg-slate-50');
+
+  await inputBox.fill('mata asap msgekak dhanna I goto meeting.');
+
+  await expect(outputBox).toContainText('මට ඉක්මනට ම්ස්ග් එකක් දාන්න මම meeting එකට යනවා.');
+  
+});
 
